@@ -7,7 +7,7 @@
 **Python | SQL | Power BI | Excel | Tableau**
 
 <div align="center">
-  <img src="assets/github-banner.webp" width="100%" alt="Kabilan Banner">
+  <img src="assets/kabilan-profile.webp" width="100%" alt="Kabilan Banner">
 </div>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kabilan-arivalagan/)
