@@ -6,7 +6,9 @@
 
 **Python | SQL | Power BI | Excel | Tableau**
 
-<img src="assets/github-banner.webp" width="100%" alt="Kabilan GitHub Banner"/>
+<div align="center">
+  <img src="assets/github-banner.webp" width="100%" alt="Kabilan Banner">
+</div>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kabilan-arivalagan/)
 [![Gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:arivalagankabilan@gmail.com)
@@ -24,7 +26,9 @@
 - 📈 Exploring data visualization using Power BI and Tableau
 - 🚀 Building practical projects and improving my technical skills
 - 🎯 Aspiring AI & Data Analytics Professional
-
+<div align="center">
+  <img src="assets/kabilan-profile.webp" width="180" alt="Kabilan Profile Photo">
+</div>
 ---
 
 ## 🛠️ Technical Skills
