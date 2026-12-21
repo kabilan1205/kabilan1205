@@ -88,11 +88,10 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kabilan-blue?style=for-the-badge&logo
+
+<h2>🐍 My GitHub Contribution Snake</h2>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kabilan1205/kabilan1205/output/github-contribution-grid-snake.svg" alt="GitHub Snake Animation">
+  <img src="https://raw.githubusercontent.com/kabilan1205/kabilan1205/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%">
 </p>
 
-
-## 🐍 My GitHub Contribution Snake
-
-![Snake animation](https://raw.githubusercontent.com/kabilan1205/kabilan1205/output/github-contribution-grid-snake.svg)
