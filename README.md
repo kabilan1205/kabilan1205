@@ -91,3 +91,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/kabilan1205/kabilan1205/output/github-contribution-grid-snake.svg" alt="GitHub Snake Animation">
 </p>
+## 🐍 My GitHub Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/kabilan1205/kabilan1205/output/github-contribution-grid-snake.svg)
